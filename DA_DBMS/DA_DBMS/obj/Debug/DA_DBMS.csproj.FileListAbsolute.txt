@@ -1,0 +1,11 @@
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.csproj.AssemblyReference.cache
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.Properties.Resources.resources
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.csproj.GenerateResource.cache
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.csproj.CoreCompileInputs.cache
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\bin\Debug\DA_DBMS.exe.config
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\bin\Debug\DA_DBMS.exe
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\bin\Debug\DA_DBMS.pdb
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.FrmLogin.resources
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.exe
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.pdb
+D:\nam3\DoAn\DA_DBMS\DA_DBMS\obj\Debug\DA_DBMS.FrmMain.resources
